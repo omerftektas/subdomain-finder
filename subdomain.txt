@@ -1,0 +1,12 @@
+main
+ftp
+admin
+local
+drive
+blog
+support
+chat
+photos
+video
+test
+aas
